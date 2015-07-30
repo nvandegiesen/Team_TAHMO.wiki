@@ -1,4 +1,4 @@
-# Wiki on lightning detection for TAHMO stations
+## Lightning detection for TAHMO stations
 
 Our Lightning Detector is our entry to the [Hackaday Prize 2015](http://hackaday.com/2015/03/10/2015-hackaday-prize-because-a-simple-idea-can-change-the-world/).
 
