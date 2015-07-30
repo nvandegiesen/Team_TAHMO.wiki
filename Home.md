@@ -2,7 +2,7 @@
 
 Our Lightning Detector is our entry to the [Hackaday Prize 2015](http://hackaday.com/2015/03/10/2015-hackaday-prize-because-a-simple-idea-can-change-the-world/).
 
-We use the AS3935 Lightning Sensor on an existing board (['Thunder Click'](http://www.mikroe.com/click/thunder/)) and build a PCB that houses this board, an AtMega328 and connections for solar power and battery back-up. The complete package can run on very low power and the data are communicated to existing TAHMO stations through the SDI12 connector/protocol. In addition, there is a connection for a [GPS module](http://www.drotek.fr/shop/fr/home/679-module-gps-ublox-neo-m8t-magnetometre-hmc5983-xxl.html) that allows fr very exact timing (20 ns) and, in a later phase, the determination of the atmospheric delay and, thereby, the precipitable atmospheric moisture.
+We use the AS3935 Lightning Sensor on an existing board (['Thunder Click'](http://www.mikroe.com/click/thunder/)) and build a PCB that houses this board, an AtMega328 and connections for solar power and battery back-up. The complete package can run on very low power and the data are communicated to existing TAHMO stations through the SDI12 connector/protocol. In addition, there is a connection for a [GPS module](http://www.drotek.fr/shop/fr/home/679-module-gps-ublox-neo-m8t-magnetometre-hmc5983-xxl.html) that allows for very exact timing (20 ns) and, in a later phase, the determination of the atmospheric delay and, thereby, the precipitable atmospheric moisture.
 
 We try to gather all information and files needed to produce the Lightning Detector here.
 
