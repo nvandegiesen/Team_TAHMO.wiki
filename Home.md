@@ -8,7 +8,7 @@ We try to gather all information and files needed to produce the Lightning Detec
 
 The overal PCB design can be seen in the picture below:
 ![PCB Design](https://cdn.hackaday.io/images/8961291438213239168.png)
-The Gerber files are available in this [Zip File](https://github.com/nvandegiesen/Team_TAHMO/blob/master/Desktop/LightningDetector1.zip).
+The Gerber files are available in this [Zip File](https://github.com/nvandegiesen/Team_TAHMO/blob/master/Desktop/LightningDetector1a.zip).
 
 The schematic can be found below: ![Schematic](https://github.com/nvandegiesen/Team_TAHMO/blob/master/Desktop/LightningDetector1_Schematic_schem.png)
 
