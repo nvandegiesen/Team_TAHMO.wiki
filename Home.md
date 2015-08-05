@@ -10,9 +10,9 @@ The latest PCB design can be seen in the picture below:
 ![PCB Design](https://github.com/nvandegiesen/Team_TAHMO/blob/master/ld_pcb.png)
 The Gerber files are available in this [Zip File](https://github.com/nvandegiesen/Team_TAHMO/blob/master/LightningDetector1.zip).
 
-The Fritzing file used to create the Gerber files and the schematic view (no breadboard view) can be found in this [Fritzing file]().
-
 The schematic can be found below: ![Schematic](https://github.com/nvandegiesen/Team_TAHMO/blob/master/LightningDetector_schem.png)
+
+The Fritzing file used to create the Gerber files and the schematic view (no breadboard view) can be found in this [Fritzing file](https://github.com/nvandegiesen/Team_TAHMO/blob/master/LightningDetector1.fzz).
 
 The parts list can be found in this [Google Sheet](https://docs.google.com/spreadsheets/d/1f64lq3rWebMx1BCG00LNtlg1ddGnNV9878ABtIFNNEs/edit?usp=sharing).
 
