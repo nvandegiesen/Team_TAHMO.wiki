@@ -6,8 +6,8 @@ We use the AS3935 Lightning Sensor on an existing board (['Thunder Click'](http:
 
 We try to gather all information and files needed to produce the Lightning Detector here.
 
-The overal PCB design can be seen in the picture below:
-![PCB Design](https://cdn.hackaday.io/images/8961291438213239168.png)
+The latest PCB design can be seen in the picture below:
+![PCB Design](https://github.com/nvandegiesen/Team_TAHMO/blob/master/ld_pcb.png)
 The Gerber files are available in this [Zip File](https://github.com/nvandegiesen/Team_TAHMO/blob/master/Desktop/LightningDetector1a.zip).
 
 The schematic can be found below: ![Schematic](https://github.com/nvandegiesen/Team_TAHMO/blob/master/LightningDetector_schem.png)
