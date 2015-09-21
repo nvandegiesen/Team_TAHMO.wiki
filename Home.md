@@ -22,6 +22,7 @@ Code development takes place through [Codebender](codebender.cc). We try to keep
 
 ###Housing
 We have designed the housing to fit the components (GPS, PCB with ThunderClick, solar panel, and batteries) while minimizing interference. OpenSCAD was used to produce the [bottom] and [top] parts. In case you want to 3D print these files, you can .stl files for the [bottom] and [top]. A rendering of the bottom part can be found below.
+
 ![Rendering](https://github.com/nvandegiesen/Team_TAHMO/blob/master/bottom_housing.png) 
 
 
