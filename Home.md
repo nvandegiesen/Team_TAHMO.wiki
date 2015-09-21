@@ -1,6 +1,6 @@
 ## Lightning detection for TAHMO stations
 
-Our Lightning Detector is our entry to the [Hackaday Prize 2015](http://hackaday.com/2015/03/10/2015-hackaday-prize-because-a-simple-idea-can-change-the-world/).
+Our Lightning Detector is our entry to the [Hackaday Prize 2015](http://hackaday.com/2015/03/10/2015-hackaday-prize-because-a-simple-idea-can-change-the-world/). We made it to the semifinals...!
 
 We use the AS3935 Lightning Sensor on an existing board (['Thunder Click'](http://www.mikroe.com/click/thunder/)) and build a PCB that houses this board, an AtMega328 and connections for solar power and battery back-up. The complete package can run on very low power and the data are communicated to existing TAHMO stations through the SDI12 connector/protocol. In addition, there is a connection for a [GPS module](http://www.drotek.fr/shop/fr/home/679-module-gps-ublox-neo-m8t-magnetometre-hmc5983-xxl.html) that allows for very exact timing (20 ns) and, in a later phase, the determination of the atmospheric delay and, thereby, the precipitable atmospheric moisture.
 
@@ -15,4 +15,6 @@ The schematic can be found below: ![Schematic](https://github.com/nvandegiesen/T
 The Fritzing file used to create the Gerber files and the schematic view (no breadboard view) can be found in this [Fritzing file](https://github.com/nvandegiesen/Team_TAHMO/blob/master/LightningDetector1.fzz).
 
 The parts list can be found in this [Google Sheet](https://docs.google.com/spreadsheets/d/1f64lq3rWebMx1BCG00LNtlg1ddGnNV9878ABtIFNNEs/edit?usp=sharing).
+
+
 
