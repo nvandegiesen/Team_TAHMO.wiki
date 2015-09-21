@@ -25,5 +25,8 @@ We have designed the housing to fit the components (GPS, PCB with ThunderClick, 
 
 ![Rendering](https://github.com/nvandegiesen/Team_TAHMO/blob/master/bottom_housing.png) 
 
+Pictures of the final product can be found here:
+![Picture bottom](https://github.com/nvandegiesen/Team_TAHMO/blob/master/IMAG1706.jpg)
+
 
 
