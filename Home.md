@@ -18,7 +18,7 @@ The Fritzing file used to create the Gerber files and the schematic view (no bre
 The parts list can be found in this [Google Sheet](https://docs.google.com/spreadsheets/d/1f64lq3rWebMx1BCG00LNtlg1ddGnNV9878ABtIFNNEs/edit?usp=sharing).
 
 ###Code
-Code development takes place through [Codebender](http://www.codebender.cc). We try to keep the latest functioning on GitHub at [this code link].
+Code development takes place through [Codebender](http://www.codebender.cc). We try to keep the latest functioning on GitHub at [this code link](https://github.com/nvandegiesen/Team_TAHMO/blob/master/AS3935.zip).
 
 ###Housing
 We have designed the housing to fit the components (GPS, PCB with ThunderClick, solar panel, and batteries) while minimizing interference. OpenSCAD was used to produce the [bottom](https://github.com/nvandegiesen/Team_TAHMO/blob/master/housing_bottom.scad) and [top](https://github.com/nvandegiesen/Team_TAHMO/blob/master/housing_top.scad) parts. In case you want to 3D print these files, you can .stl files for the [bottom](https://github.com/nvandegiesen/Team_TAHMO/blob/master/housing_bottom.stl) and [top](https://github.com/nvandegiesen/Team_TAHMO/blob/master/housing_top.stl). A rendering of the bottom part can be found below. Actually, the .stl links above render directly very nicely in GitHub!
